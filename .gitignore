@@ -4,3 +4,9 @@
 .vscode/launch.json
 .vscode/ipch
 .qodo
+node_modules/
+.env
+.env.*
+!.env.example
+*-backups/
+.*-backups/
